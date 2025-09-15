@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<title>$OWL</title>
+	<meta charset="UTF-8" />
+	<meta name="format-detection" content="telephone=no" />
+	<style>
+		@keyframes exit-load {
+			0% {
+				opacity: 1;
+				visibility: visible;
+			}
+
+			100% {
+				opacity: 0;
+				visibility: hidden;
+			}
+		}
+
+		@keyframes load-scale {
+			0% {
+				scale: 0.5;
+			}
+
+			50% {
+				scale: 1;
+			}
+
+			100% {
+				scale: 0.5;
+			}
+		}
+
+		.loader {
+			position: fixed;
+			inset: 0;
+			z-index: 500;
+			/* background-color: #000; */
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			opacity: 1;
+			visibility: visible;
+			pointer-events: none;
+		}
+
+		.loaded .loader {
+			animation: exit-load 0.45s ease 0.6s forwards;
+		}
+
+		.loader img {
+			display: inline-block;
+			width: 200px;
+			animation: load-scale 1.5s linear infinite;
+		}
+	</style>
+	<link rel="stylesheet" href="css/style.min.css" />
+	<link rel="shortcut icon" href="img/logo.png" type="image/png" />
+	<!-- <meta name="robots" content="noindex, nofollow"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+
+<body>
+	<div class="loader">
+		<img src="img/hero/owl.png" alt="Cat Image" />
+	</div>
+	<div class="wrapper">
+		<header class="header">
+			<div class="header__box">
+				<a href="index.html" class="header__logo"><img src="img/logo.png" alt="Logo Icon" /><i></i></a>
+				<div class="header__menu menu">
+					<button type="button" class="menu__icon icon-menu">
+						<span></span><i></i>
+					</button>
+					<nav class="menu__body">
+						<ul class="menu__list">
+							<li class="menu__item">
+								<a href="index.html" class="menu__link menu__link--mochi">
+									<span>OWL</span>
+								</a>
+							</li>
+							<li class="menu__item">
+								<a target="_blank" href="https://x.com/" class="menu__link">
+									<span>Twitter</span>
+									<!-- <div>
+										<img src="img/icons/01.svg" alt="Icon" /><img src="img/icons/01-white.svg" alt="Icon" />
+									</div> -->
+								</a>
+							</li>
+
+							<!-- <li class="menu__item">
+								<a target="_blank" href="https://opensea.io/collection/mochimonsbase" class="menu__link">
+									<span>Mochimons NFTs</span>
+									<div>
+										<img src="img/icons/02.svg" alt="Icon" /><img src="img/icons/02-white.svg" alt="Icon" />
+									</div>
+								</a>
+							</li> -->
+							<li class="menu__item">
+								<a target="_blank" href="https://t.me/" class="menu__link">
+									<span>Telegram</span>
+									<!-- <div>
+										<img src="img/icons/03.svg" alt="Icon" /><img src="img/icons/03-white.svg" alt="Icon" />
+									</div> -->
+								</a>
+							</li>
+							<li class="menu__item">
+								<a target="_blank" href="index.html#" data-goto=".page__how-to-buy"
+									class="menu__link menu__link--dark">
+									<span>How to get $OWL</span>
+								</a>
+							</li>
+						</ul>
+					</nav>
+				</div>
+			</div>
+		</header>
+
+		<main class="page">
+			<section class="page__hero hero">
+				<div class="hero__background">
+					<img src="img/owlbg.png" alt="Sky Image" />
+					<img src="img/owlbg.png" alt="Sky Image" />
+					<img src="img/owlbg.png" alt="Sky Image" />
+				</div>
+				<div class="hero__container">
+					<h1 class="hero__title">
+						<p><span>M</span><span>E</span><span>E</span><span>T</span></p>
+						<br />
+						<p class="orange">
+							<span>$</span><span>O</span><span>W</span><span>L</span>
+						</p>
+						<img src="img/hero/owl.png" alt="Cat Image" />
+					</h1>
+					<div class="hero__bottom">
+						<div class="hero__bottom-text">
+							<p>CREATED BY</p>
+							<p>MATT FURIE</p>
+						</div>
+						<div class="hero__bottom-buttons">
+							<a target="_blank"
+								href="https://dexscreener.com"
+								class="hero__bottom-button"><span>Chart</span><img src="img/icons/arrow.svg"
+									alt="Arrow Icon" /></a>
+							<a href="index.html#" data-goto=".page__join"
+								class="hero__bottom-button hero__bottom-button--white"><span>Join us</span></a>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="page__buy-mochi buy-mochi">
+				<div class="buy-mochi__backgroung">
+					<img src="img/buy/background.png" alt="Background picture" />
+				</div>
+				<div class="buy-mochi__box">
+					<div data-watch-threshold="0.5" data-watch-once data-watch
+						class="buy-mochi__content content-buy-mochi">
+						<div class="content-buy-mochi__background"></div>
+						<h2 data-watch-threshold="0.5" data-watch-once data-watch class="content-buy-mochi__title">
+							<span>G</span><span>e</span><span>t</span> <br />
+							<span>$</span><span>O</span><span>W</span><span>L</span>
+						</h2>
+						<div class="content-buy-mochi__images">
+							<div class="content-buy-mochi__image-text">
+								<img src="img/buy/05.png" alt="Icon" />
+							</div>
+							<div class="content-buy-mochi__image-cat">
+								<img src="img/buy/01.png" alt="Cat Image" />
+							</div>
+						</div>
+					</div>
+					<div class="buy-mochi__items">
+						<a target="_blank" href="index.html#" data-goto=".page__how-to-buy"
+							class="buy-mochi__item item-buy-mochi">
+							<h3 class="item-buy-mochi__title">
+								<span>How to get</span><img src="img/icons/arrow.svg" alt="Arrow Icon" />
+							</h3>
+							<div class="item-buy-mochi__text">
+								$OWL is on Solana. View our tutorial here.
+							</div>
+						</a>
+						<div class="buy-mochi__item-box">
+							<a target="_blank"
+								href="https://dexscreener.com"
+								class="buy-mochi__item item-buy-mochi">
+								<h3 class="item-buy-mochi__title">
+									<span>Dexc</span>
+									<img src="img/buy/" alt="Image" />
+								</h3>
+							</a>
+							<!-- <a target="_blank" href="https://matcha.xyz/tokens/base/0xf6e932ca12afa26665dc4dde7e27be02a7c02e50" class="buy-mochi__item item-buy-mochi">
+								<h3 class="item-buy-mochi__title">
+									<img src="img/buy/03.webp" alt="Image" />
+									<span>Matcha</span>
+								</h3>
+							</a> -->
+						</div>
+						<!-- <a target="_blank" href="https://www.mexc.com/uk-UA/exchange/MOCHI_USDT?" class="buy-mochi__item item-buy-mochi">
+							<h3 class="item-buy-mochi__title">
+								<span>MEXC</span>
+								<img src="img/buy/03.png" alt="Image" />
+								<img src="img/icons/arrow.svg" alt="Arrow Icon" />
+							</h3>
+						</a> -->
+					</div>
+				</div>
+			</section>
+			<section class="page__base base">
+				<div class="base__container">
+					<div class="base__decor-item base__decor-item--1">
+						<img loading="lazy" src="index.html" />
+					</div>
+					<div class="base__decor-item base__decor-item--2">
+						<img loading="lazy" src="img/base/owlyfly.png" alt="Decor Image" />
+					</div>
+					<div data-watch-threshold="0.6" data-watch-once data-watch class="base__header">
+						<h2 class="base__header-title">
+							<span>$</span><span>O</span><span>W</span><span>L</span><i></i>
+						</h2>
+						<div class="base__header-label">Featured in The Night Riders</div>
+					</div>
+					<div class="base__items">
+						<div class="base__item item-base">
+							<div class="item-base__text">
+								"Owl is a unique creation by renowned artist Matt Furie, featured in 'The Night Riders'
+								illustrated book, which came out in 2012. This character embodies a blend of wisdom and
+								enigmatic charm, reflecting Furie's distinctive style."
+							</div>
+							<div data-watch-threshold="0.8" data-watch-once data-watch class="item-base__image">
+								<span>Released same time as Hoppy!<br />
+
+								</span>
+								<img src="img/base/01.svg" alt="Icon" />
+							</div>
+						</div>
+						<div class="base__item item-base">
+							<div class="item-base__text">
+								Matt Furie's portrayal of Owl introduces an iconic yet humble character to 'The Night
+								Riders' book, inviting readers to appreciate the balance of wisdom and mystery found in
+								the natural world.
+							</div>
+							<div data-watch-threshold="0.8" data-watch-once data-watch class="item-base__image">
+								<span>It's time for the Owl to takeover!</span>
+								<img src="img/base/02.svg" alt="Icon" />
+							</div>
+						</div>
+						<div class="base__item item-base">
+							<div class="item-base__text">
+								<span>
+									<span>
+										Owl is on a mission to soar high and take center stage in Matt Furie's
+										narrative, as he rightfully
+									</span>
+								</span>
+								<span><span class="no-wrap">deserves!</span> <i></i></span>
+
+							</div>
+							<div data-watch-threshold="0.8" data-watch-once data-watch class="item-base__image">
+								<span>Yes that's right!</span>
+								<img src="img/base/03.svg" alt="Icon" />
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<div class="page__line line">
+				<div class="line__line">
+					<div class="line__line-row">
+						<div class="line__line-item line__line-item--mob">
+							<img src="img/line/01.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item line__line-item--mob">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--mob">
+							<img src="img/line/02.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item line__line-item--tab">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--tab">
+							<img src="img/line/03.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item">
+							<img src="img/line/01.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<img src="img/line/02.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<span>$OWLY by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<img src="img/line/03.png" alt="Smile Icon" />
+						</div>
+					</div>
+					<div class="line__line-row">
+						<div class="line__line-item line__line-item--mob">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--mob">
+							<img src="img/line/02.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item line__line-item--tab">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--tab">
+							<img src="img/line/03.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item">
+							<img src="img/line/01.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<img src="img/line/02.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<img src="img/line/03.png" alt="Smile Icon" />
+						</div>
+					</div>
+				</div>
+				
+			</div>
+			<section class="page__items items">
+				<div class="items__background">
+					<div>
+						<img loading="lazy" src="img/items/01.png" alt="Background Image" />
+					</div>
+					<div>
+						<img loading="lazy" src="img/items/owlfly.png" alt="Cat Image" />
+					</div>
+				</div>
+				<div class="items__container">
+					<div class="items__body">
+						<div data-watch-threshold="0.3" data-watch-once data-watch class="items__item item-items">
+							<span class="item-items__decor-top"><i></i><i></i></span>
+							<h3 class="item-items__title">
+								<span>0</span><span>%</span> <span>i</span><span>T</span><span>a</span><span>x.</span>
+							</h3>
+							<div class="item-items__text">
+								There are no contract fees when swapping $OWL.
+							</div>
+							<!-- <a
+                  target="_blank"
+                  href="https://medium.com/@mochibase/mochis-migration-to-sustainable-growth-77c7486121f5"
+                  class="item-items__button"
+                  ><span>read more</span></a
+                > -->
+						</div>
+						<div data-watch-threshold="0.3" data-watch-once data-watch class="items__item item-items">
+							<span class="item-items__decor-top"><i></i><i></i></span>
+							<h3 class="item-items__title">
+								<span>B</span><span>u</span><span>r</span><span>n</span><span>t</span><span></span><span>i</span>
+								<span>L</span><span>P.</span>
+							</h3>
+							<div class="item-items__text">
+								Rest assured! $OWL's liquidity is burnt.
+							</div>
+						</div>
+						<div data-watch-threshold="0.3" data-watch-once data-watch class="items__item item-items">
+							<span class="item-items__decor-top"><i></i><i></i></span>
+							<h3 class="item-items__title">
+								<span>T</span><span>O</span><span>T</span><span>AL</span>
+								<span>i</span><br /><span>S</span><span>U</span><span>P</span><span>P</span><span>L</span><span>Y</span><span></span><span></span>
+							</h3>
+							<div class="item-items__text">
+								The total supply of $OWL is 1,000,000,000
+							</div>
+							<!-- <a target="_blank" href="https://www.cyberscope.io/audits/2-mochi" class="item-items__button"><span>read more</span></a> -->
+						</div>
+					</div>
+				</div>
+			</section>
+			
+			<section class="page__road-map road-map">
+				<div class="road-map__container">
+					<!-- <h2 data-watch-threshold="0.5" data-watch-once data-watch class="road-map__title">
+						<span>R</span><span>O</span><span>A</span><span>D</span><span>M</span><span>A</span><span>P</span>
+					</h2> -->
+					<div data-watch-threshold="0.5" data-watch-once data-watch data-prlx-parent class="road-map__image">
+						<img loading="lazy" data-prlx src="img/roadmap/owlybook.png" alt="Island with Cats" />
+					</div>
+					<!-- <div data-watch-threshold="0.5" data-watch-once data-watch class="road-map__steps steps-road-map">
+						<div class="steps-road-map__row">
+							<div data-watch-threshold="0.5" data-watch-once data-watch class="steps-road-map__row-item item-steps-road-map">
+								<h3 class="item-steps-road-map__title">
+									<span>Mochindise</span>
+								</h3>
+								<div class="item-steps-road-map__text">
+									<p>
+										<span>Ready for hats, hoodies and plushies? </span>
+									</p>
+									<p>
+										This cute cat is coming offchain for a moment in the form
+										of merchandise so all Mochi Maxi’s can have a piece of the
+										orange fur-ball in real life.
+									</p>
+									<p>
+										All profits will go back into the project, and a
+										percentage will go to charity.
+									</p>
+								</div>
+							</div>
+							<div class="steps-road-map__row-road">
+								<div class="steps-road-map__row-road-image">
+									<svg xmlns="http://www.w3.org/2000/svg" width="879" height="164" viewBox="0 0 879 164" fill="none">
+										<path d="M0 1H759.102C917.633 0.999026 917.633 163 759.102 163" stroke="black" stroke-width="2" />
+									</svg>
+								</div>
+							</div>
+						</div>
+						<div class="steps-road-map__row">
+							<div class="steps-road-map__row-road">
+								<div class="steps-road-map__row-road-image">
+									<svg xmlns="http://www.w3.org/2000/svg" width="566" height="164" viewBox="0 0 566 164" fill="none">
+										<path d="M566 1H77.5115C-24.5038 0.999026 -24.5038 163 77.5115 163" stroke="black" stroke-width="2" />
+									</svg>
+								</div>
+							</div>
+							<div data-watch-threshold="0.5" data-watch-once data-watch class="steps-road-map__row-item item-steps-road-map">
+								<h3 class="item-steps-road-map__title">
+									<span>Mochimon PFP NFTs</span>
+								</h3>
+								<div class="item-steps-road-map__text">
+									<p>
+										Profile pictures for the whole $MOCHI family to show off
+										as Mochi becomes the face of catcoins.
+									</p>
+								</div>
+							</div>
+						</div>
+						<div class="steps-road-map__row">
+							<div data-watch-threshold="0.5" data-watch-once data-watch class="steps-road-map__row-item item-steps-road-map">
+								<h3 class="item-steps-road-map__title">
+									<span>Tamamochi — <br />
+										Mochi’s own NFT <br />
+										Game.</span>
+								</h3>
+								<div class="item-steps-road-map__text">
+									<p>
+										Connect with your pet Mochi in an onchain tamagotchi style
+										game that will attract the masses.
+									</p>
+									<p>
+										<span>$MOCHI and Mochimons will benefit hugely!</span>
+									</p>
+								</div>
+							</div>
+							<div class="steps-road-map__row-road">
+								<div class="steps-road-map__row-road-image">
+									<svg xmlns="http://www.w3.org/2000/svg" width="203" height="171" viewBox="0 0 203 171" fill="none">
+										<path d="M202 171V58.5C202 27.0198 176.48 1.5 145 1.5H0" stroke="black" stroke-width="2" />
+									</svg>
+								</div>
+							</div>
+						</div>
+						<div class="steps-road-map__row">
+							<div class="steps-road-map__row-road"></div>
+							<div data-watch-threshold="0.5" data-watch-once data-watch class="steps-road-map__row-item item-steps-road-map">
+								<h3 class="item-steps-road-map__title">
+									<span>ONCHAIN GIVING & ENABLING</span>
+								</h3>
+								<div class="item-steps-road-map__text">
+									<p>
+										Mochi seeks to use its platform and treasury to give back
+										and enable. Whether it would be donating to great causes,
+										or enabling builders and artists on Base by providing
+										funding, Mochi strives to be a key player in the Base
+										ecosystem and pushes to cultivate the culture onchain.
+									</p>
+								</div>
+							</div>
+						</div>
+					</div> -->
+
+					<!-- <a target="_blank" href="https://medium.com/@mochibase/mochi-2023-roadmap-108679a7f4f9" class="road-map__bottom-button"><span>Read More</span><img src="img/icons/arrow.svg" alt="Arrow Icon" /></a> -->
+				</div>
+			</section>
+			<section class="page__join join">
+				<div data-prlx-parent class="join__main-back">
+					<i></i>
+					<img data-prlx src="img/owlbg.png" alt="Sky Image" />
+				</div>
+				<div class="join__container">
+					<div data-watch-threshold="0.6" data-watch-once data-watch class="join__body">
+						<div class="join__main-block">
+							<h2 class="join__title">
+								<span>J</span><span>o</span><span>i</span><span>n</span><span>i</span><span>
+								</span><span>U</span><span>s</span>
+							</h2>
+							<a target="_blank"
+								href="https://pump.fun/"
+								class="join__button"><span>GET NOW</span></a>
+						</div>
+						<div class="join__items">
+							<div class="join__item" style="--i: 3">
+								<a target="_blank"
+									href="https://dexscreener.com"
+									class="join__link">
+									<img src="img/join/07.svg" alt="Icon" />
+								</a>
+							</div>
+							<div class="join__item" style="--i: 1">
+								<!-- <a target="_blank" href="https://www.instagram.com/themochimons" class="join__link">
+									<img src="img/join/01.png" alt="Icon" />
+								</a> -->
+							</div>
+							<div class="join__item" style="--i: 2">
+								<!-- <a target="_blank" href="https://warpcast.com/~/channel/mochi" class="join__link">
+									<img src="img/join/02.png" alt="Icon" />
+								</a> -->
+							</div>
+							<div class="join__item" style="--i: 1">
+								<a target="_blank" href="https://t.me/" class="join__link">
+									<img src="img/join/03.svg" alt="Icon" />
+								</a>
+							</div>
+							<div class="join__item" style="--i: 4">
+								<!-- <a target="_blank" href="https://medium.com/@mochibase" class="join__link">
+									<img src="img/join/04.svg" alt="Icon" />
+								</a> -->
+							</div>
+
+							<div class="join__item" style="--i: 6">
+								<a target="_blank" href="https://x.com/" class="join__link">
+									<img src="img/join/06.svg" alt="Icon" />
+								</a>
+							</div>
+						</div>
+						<div class="join__background">
+							<img src="img/join/owl.png" alt="Cat Icon" />
+						</div>
+					</div>
+				</div>
+			</section>
+			<div class="page__line line">
+				<div class="line__line">
+					<div class="line__line-row">
+						<div class="line__line-item line__line-item--mob">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--mob">
+							<img src="img/line/02.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item line__line-item--tab">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--tab">
+							<img src="img/line/03.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item">
+							<img src="img/line/01.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<span>$OWLY by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<img src="img/line/02.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<img src="img/line/03.png" alt="Smile Icon" />
+						</div>
+					</div>
+					<div class="line__line-row">
+						<div class="line__line-item line__line-item--mob">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--mob">
+							<img src="img/line/02.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item line__line-item--tab">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--tab">
+							<img src="img/line/03.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item">
+							<img src="img/line/01.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<img src="img/line/02.png" alt="Smile Icon" />
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<span>$OWL by Matt Furie</span>
+						</div>
+						<div class="line__line-item line__line-item--pc">
+							<img src="img/line/03.png" alt="Smile Icon" />
+						</div>
+					</div>
+				</div>
+			</div>
+			<button type="button" data-popup="#popup" style="display: none"></button>
+		</main>
+		<footer data-watch-threshold="0.6" data-watch-once data-watch class="footer">
+			<div class="footer__container">
+				<div class="footer__box">
+					<div class="footer__top">
+						<div class="footer__columns">
+							<div class="footer__column">
+								<a target="_blank" href="index.html#" data-goto=".page__how-to-buy"
+									class="footer__column-item active">how to get</a>
+								<!-- <a target="_blank" href="https://t.me/" class="footer__column-item">Inspector bot</a> -->
+								<a href="index.html#" data-goto=".page__join" class="footer__column-item">CONTACT US</a>
+								<!-- <a target="_blank" href="https://mochithecatcoin.com/#About" class="footer__column-item">About</a> -->
+							</div>
+							<div class="footer__column">
+								<!-- <a target="_blank" href="https://opensea.io/collection/mochimonsbase" class="footer__column-item">Mochimons NFTs</a> -->
+								<!-- <a target="_blank" href="https://zora.co/collect/base:0xf559cd78d14f879c0e974ce38ce5fe6cd36c804c" class="footer__column-item">Mochimons Media</a> -->
+								<!-- <a target="_blank" href="https://mochithecatcoin.com/#About" class="footer__column-item">About</a> -->
+							</div>
+						</div>
+						<div class="footer__social">
+							<a target="_blank" href="https://t.me/" class="footer__social-item">
+								<img src="img/footer/02.svg" alt="Icon" />
+							</a>
+							<!-- <a target="_blank" href="https://www.instagram.com/themochimons" class="footer__social-item">
+								<img src="img/footer/06.svg" alt="Icon" />
+							</a> -->
+							<!-- <a target="_blank" href="https://medium.com/@mochibase" class="footer__social-item">
+								<img src="img/footer/04.svg" alt="Icon" />
+							</a> -->
+							<a target="_blank" href="https://x.com/" class="footer__social-item">
+								<img src="img/footer/05.svg" alt="Icon" />
+							</a>
+							<!-- <a target="_blank" href="https://warpcast.com/~/channel/mochi" class="footer__social-item">
+								<img src="img/footer/07.svg" alt="Icon" />
+							</a> -->
+							<!-- <a target="_blank" href="https://opensea.io/collection/mochimonsbase" class="footer__social-item">
+								<img src="img/footer/08.svg" alt="Icon" />
+							</a>
+							<a target="_blank" href="https://magiceden.io/collections/base/0x949bed087ff0241e04e98d807de3c3dd97eaa381" class="footer__social-item">
+								<img src="img/footer/09.svg" alt="Icon" />
+							</a> -->
+						</div>
+					</div>
+					<div class="footer__bottom">
+						<!-- <div class="footer__bottom-bottom">
+							<a href="https://t.me/"><span>Designed by Osnovo</span>
+								<svg xmlns="http://www.w3.org/2000/svg" width="29" height="18" viewBox="0 0 29 18" fill="none">
+									<path d="M21.6898 0.59668H15.3555L18.5227 5.87484L21.6898 11.153L24.8563 5.87484L28.0235 0.59668H21.6898Z" fill="url(#paint0_linear_418_5)"></path>
+									<path d="M8.73308 17.4011H16.4869L12.6104 10.9397L8.73308 4.47754L4.8558 10.9397L0.978516 17.4011H8.73308Z" fill="url(#paint1_linear_418_5)"></path>
+									<defs>
+										<linearGradient id="paint0_linear_418_5" x1="24.3973" y1="-2.77552" x2="16.5038" y2="8.84742" gradientUnits="userSpaceOnUse">
+											<stop stop-color="#003AF9"></stop>
+											<stop offset="1" stop-color="#00ACFF"></stop>
+										</linearGradient>
+										<linearGradient id="paint1_linear_418_5" x1="15.7805" y1="5.14307" x2="5.34157" y2="23.3002" gradientUnits="userSpaceOnUse">
+											<stop stop-color="#FFDF00"></stop>
+											<stop offset="1" stop-color="#FF6100"></stop>
+										</linearGradient>
+									</defs>
+								</svg>
+							</a>
+						</div> -->
+					</div>
+				</div>
+			</div>
+			<div class="footer__decor">
+				<img loading="lazy" src="img/footer/furieowly.png" alt="Cat Image" />
+			</div>
+		</footer>
+
+	</div>
+	<script src="js/app.min.js"></script>
+	<div id="popup" aria-hidden="true" class="popup">
+		<div class="popup__wrapper">
+			<div class="popup__content">
+				<button data-close type="button" class="popup__close">
+					<img src="img/line/close.png" alt="" />
+				</button>
+				<div class="popup__text">$OWL Contract Address copied successfully</div>
+				<button data-close class="popup__button"><span>Ok</span></button>
+			</div>
+		</div>
+	</div>
+
+</body>
+
+</html>
